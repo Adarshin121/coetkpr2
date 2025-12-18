@@ -6,6 +6,7 @@ import { Route, Routes } from 'react-router-dom'
 import Add from './components/Add'
 import View from './components/View'
 import Navbar from './components/Navbar'
+import Name from './components/Name'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -16,6 +17,7 @@ function App() {
     <Routes>
       <Route path='/' element={<View/>}/>
       <Route path='/add' element={<Add/>}/>
+      <Route path='/name' element={<Name/>}/>
     </Routes> 
       
     </>
